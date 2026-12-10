@@ -124,6 +124,8 @@ if [ "$1" = "cycle" ]; then
     [ "$interactive" != "1" ] && exit 0
     current=$(get_profile "$backend")
     cycle_profile "$current"
+    # Refresh the module now that the profile is set (matches "signal" in config.jsonc)
+    pkill -RTMIN+8 -x waybar
     exit 0
 fi
 

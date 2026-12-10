@@ -169,6 +169,8 @@
         "exec": "~/.config/waybar/scripts/power-profile",
         "return-type": "json",
         "interval": 5,
+        "signal": 8,
+        "exec-on-event": false,
         "on-click": "~/.config/waybar/scripts/power-profile cycle"
     },
 
